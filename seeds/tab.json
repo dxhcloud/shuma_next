@@ -1,0 +1,25 @@
+{
+  "categories": [
+    { "en": "phone", "cn": "手机" },
+    { "en": "pc", "cn": "台式电脑" },
+    { "en": "laptop", "cn": "笔记本" },
+    { "en": "lcd", "cn": "显示器" },
+    { "en": "keyboard", "cn": "键盘" },
+    { "en": "mouse", "cn": "鼠标" },
+    { "en": "headset", "cn": "耳机" },
+    { "en": "acoustics", "cn": "音响" },
+    { "en": "tv", "cn": "电视" },
+    { "en": "watch", "cn": "智能手表" }
+  ],
+  "usecase": [
+    { "en": "summer", "cn": "夏季必备" },
+    { "en": "esports", "cn": "电子竞技" },
+    { "en": "diy", "cn": "装机指南" },
+    { "en": "wear", "cn": "智能穿戴" },
+    { "en": "mi", "cn": "音乐潮流" },
+    { "en": "software", "cn": "应用软件" },
+    { "en": "digital", "cn": "数码配件" },
+    { "en": "discount", "cn": "精选优惠" }
+  ],
+  "tag": []
+}

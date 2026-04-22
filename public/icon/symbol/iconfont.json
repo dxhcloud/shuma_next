@@ -1,0 +1,37 @@
+{
+  "id": "2718263",
+  "name": "数码-彩色svg",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "19144228",
+      "name": "苏宁易购",
+      "font_class": "suningyigou",
+      "unicode": "e66e",
+      "unicode_decimal": 58990
+    },
+    {
+      "icon_id": "17924214",
+      "name": "京东",
+      "font_class": "jingdong1",
+      "unicode": "e8a8",
+      "unicode_decimal": 59560
+    },
+    {
+      "icon_id": "4260293",
+      "name": "拼多多",
+      "font_class": "pdd",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "4368679",
+      "name": "天猫",
+      "font_class": "tm",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    }
+  ]
+}

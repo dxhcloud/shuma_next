@@ -1,0 +1,58 @@
+.ask-card {
+  position: absolute;
+  width: 100%;
+  transform: translateZ(0);
+  user-select: none;
+  text-size-adjust: none;
+  padding: 15px 0 2px;
+  .card-item {
+    margin: 0 12px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    background-color: #fff;
+    padding: 16px 12px;
+    display: flex;
+    .card-head {
+      flex: 1;
+      margin-right: 5px;
+      .card-title {
+        color: #1d2127;
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .card-info {
+        color: #8590a6;
+        font-size: 12px;
+        .info-time {
+          display: inline-block;
+        }
+        .info-num {
+          display: inline-block;
+          margin-left: 30px;
+        }
+      }
+    }
+    .card-extra {
+      // width: 50px;
+      min-width: 70px;
+      position: relative;
+      button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 100%;
+        height: 28px;
+        border-radius: 14px;
+        background-color: #ecfafb;
+        line-height: 28px;
+        color: #15c5ce;
+        font-size: 14px;
+        i {
+          font-size: 14px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}

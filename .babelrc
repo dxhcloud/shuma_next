@@ -1,0 +1,20 @@
+{
+  "presets": ["next/babel"],
+  "plugins": [
+    [
+      "module-resolver",
+      {
+        "alias": {
+          "@/components": "./components",
+          "@/pages": "./pages",
+          "@/public": "./public",
+          "@/utils": "./utils",
+          "@/styles": "./styles",
+          "@/store": "./store",
+          "@/seeds": "./seeds",
+          "@/lib": "./lib"
+        }
+      }
+    ]
+  ]
+}

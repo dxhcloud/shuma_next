@@ -1,0 +1,17 @@
+// PX：关闭自动保存
+
+#iScroll-wrapper-find {
+  position: absolute;
+  z-index: 1;
+  top: 60px;
+  bottom: 55px;
+  width: 100%;
+  max-width: 750PX;
+  overflow: hidden;
+  padding-top: 15px;
+}
+
+.find {
+  padding-top: 70px;
+  background-color: #f3f5f6;
+}

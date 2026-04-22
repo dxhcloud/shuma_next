@@ -1,0 +1,40 @@
+.art-rich {
+  margin-top: 20px;
+  color: #444;
+  line-height: 1.5;
+  font-size: 16px;
+  overflow: hidden;
+  img {
+    display: block;
+    margin: 16px auto;
+    height: 200px;
+    width: auto;
+    object-fit: cover;
+  }
+  p {
+    margin: 14px 0;
+  }
+  a {
+    color: #fe1b48;
+    transition: color 0.3s ease;
+  }
+  h3 {
+    font-weight: 700;
+    color: #000;
+    line-height: 1.579;
+    position: relative;
+    &::before {
+      content: '';
+      display: inline-block;
+      position: static;
+      margin-right: 4px;
+      margin-top: -3px;
+      width: 16px;
+      height: 16px;
+      vertical-align: middle;
+      background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAM1BMVEUAAAD/YGD/Xl7/X1//a2v/X1//enr/X1//YGD/X1//b2//X1//X1//YGD/YWH/Xl7/Xl6tC6eVAAAAEHRSTlMAgOzLE2YCmTV5CqWTUkk2rbJclgAAAIRJREFUSMftlMEKgCAQRMtVU0vb///aIII5tnNYKPCdffAQnWXyFVrdUyTOZ1HVkLJZ6HojxSqs+rBFSkCXTUAXIaCLEND1LqCLENBFCOiyCOgiBHRRgoZuFMDJCgctOCeF4XqtUlyeBmpcnjdqPL+oFI+ZqeyQDXYqG8bYPvc1LpN/cQEDvh+z6ML+gAAAAABJRU5ErkJggg==)
+        no-repeat 50%;
+      background-size: cover;
+    }
+  }
+}

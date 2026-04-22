@@ -1,0 +1,23 @@
+.lightbox-overlay {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 9;
+  background-color: #000;
+  opacity: 0.8;
+}
+
+.lightbox {
+  position: absolute;
+  top: 50px;
+  width: 100%;
+  z-index: 10;
+  padding: 16px;
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}

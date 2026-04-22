@@ -1,0 +1,59 @@
+// PX：关闭自动保存
+
+.headpor {
+  position: relative;
+  overflow: hidden;
+  max-width: 750PX;
+}
+
+#iScroll-wrapper-headtabs {
+  width: 100%;
+  height: 60px;
+  max-width: 750PX;
+  overflow: hidden;
+}
+.head-tabs {
+  position: absolute;
+  top: 0;
+  z-index: 9;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  height: 60px;
+  width: 680px;
+  transform: translateZ(0);
+  text-size-adjust: none;
+  user-select: none;
+  background-color: #fff;
+  .tabs-item {
+    float: left;
+    line-height: 60px;
+    font-size: 18px;
+    white-space: nowrap;
+    a {
+      display: block;
+      width: 100%;
+      height: 100%;
+      padding: 0 20px;
+    }
+    &.active {
+      font-size: 22px;
+      font-weight: 700;
+      a {
+        color: #1d2127;
+      }
+      span {
+        position: relative;
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: -6px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 80%;
+          height: 4px;
+          border-radius: 4px;
+          background-color: #15c5ce;
+        }
+      }
+    }
+  }
+}
